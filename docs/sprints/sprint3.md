@@ -9,6 +9,7 @@
 </p>
 
 ## 💻 Demonstração do Sistema
+![Demonstração](/docs/assets/sprint3.gif)
 
 ## 📝 Backlog da Sprint
 
